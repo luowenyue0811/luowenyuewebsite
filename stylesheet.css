@@ -1906,3 +1906,463 @@ a {
         font-size: 10.5px;
     }
 }
+
+
+/* ==========================================
+   COURSE REFLECTIONS: 9 WEEK ENTRIES
+========================================== */
+
+#reflections .week-menu {
+    max-height: 68vh;
+    overflow-y: auto;
+    padding-right: 8px;
+}
+
+#reflections .week-menu a {
+    min-height: 59px;
+    padding: 6px 8px;
+}
+
+#reflections .week-menu .menu-no {
+    font-size: 27px;
+}
+
+#reflections .week-menu .menu-name {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+}
+
+#reflections .week-menu .menu-name small {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8px;
+}
+
+
+/* ==========================================
+   WEEK 7: REFLECTIVE PAUSE
+========================================== */
+
+#week-7.week-seven-custom {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 0.78fr 1.22fr;
+    align-items: center;
+    gap: 6vw;
+
+    min-height: 100vh;
+    height: 100svh;
+    padding: 100px 7vw 80px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #DAD9DE;
+    color: #29272D;
+}
+
+#week-7 .week-seven-heading {
+    position: relative;
+}
+
+#week-7 .week-seven-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(60px, 7vw, 96px);
+    line-height: 0.94;
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin: 22px 0;
+}
+
+#week-7 .week-seven-heading h2 em {
+    color: #C72E70;
+    font-weight: 400;
+}
+
+#week-7 .week-seven-subtitle {
+    color: #77717B;
+    font-size: 9px;
+    letter-spacing: 1.7px;
+    line-height: 1.8;
+    max-width: 330px;
+}
+
+#week-7 .week-seven-number {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(120px, 16vw, 205px);
+    line-height: 0.9;
+    color: rgba(199, 46, 112, 0.14);
+    margin-top: 30px;
+}
+
+#week-7 .week-seven-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #77717B;
+}
+
+#week-7 .week-seven-content {
+    box-sizing: border-box;
+    max-height: 68vh;
+    overflow-y: auto;
+    padding: 28px 32px;
+
+    background: rgba(255, 255, 255, 0.65);
+    border-left: 3px solid #C72E70;
+}
+
+#week-7 .week-seven-section-label {
+    color: #C72E70;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+#week-7 .week-seven-content h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(22px, 2vw, 28px);
+    line-height: 1.3;
+    font-weight: 400;
+    margin: 0 0 20px;
+}
+
+#week-7 .week-seven-content p:not(.week-seven-section-label) {
+    color: #504C55;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+
+/* ==========================================
+   WEEK 8–10: SHARED IMAGE PAGE LAYOUT
+========================================== */
+
+.week-image-slide {
+    box-sizing: border-box;
+    display: block !important;
+
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    height: 100svh;
+
+    padding: 95px 7vw 80px !important;
+    overflow: hidden;
+
+    background: #DAD9DE;
+    color: #29272D;
+}
+
+.week-image-inner {
+    display: grid;
+    grid-template-columns: 0.72fr 1.28fr;
+    align-items: center;
+    gap: 5vw;
+
+    width: 100%;
+    max-width: 1450px;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.week-image-heading {
+    position: relative;
+    min-width: 0;
+}
+
+.week-image-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(55px, 6.5vw, 88px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -2px;
+    margin: 22px 0;
+}
+
+.week-image-heading h2 em {
+    color: #C72E70;
+    font-weight: 400;
+}
+
+.week-image-subtitle {
+    color: #77717B;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    line-height: 1.8;
+}
+
+.week-image-number {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(115px, 14vw, 185px);
+    line-height: 0.95;
+    color: rgba(199, 46, 112, 0.14);
+    margin-top: 28px;
+}
+
+.week-image-label {
+    color: #77717B;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* RIGHT SIDE: TEXT AND IMAGE */
+
+.week-image-main {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: 22px;
+    align-items: center;
+}
+
+.week-image-copy {
+    min-width: 0;
+    max-height: 68vh;
+    overflow-y: auto;
+    padding: 22px 8px 22px 22px;
+
+    background: rgba(255, 255, 255, 0.65);
+    border-left: 3px solid #C72E70;
+}
+
+.week-section-label {
+    color: #C72E70;
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    margin-bottom: 13px;
+}
+
+.week-image-copy h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(20px, 1.7vw, 25px);
+    line-height: 1.3;
+    font-weight: 400;
+    margin: 0 0 17px;
+}
+
+.week-image-copy p:not(.week-section-label) {
+    color: #504C55;
+    font-size: 10.5px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+
+/* IMAGE FRAME */
+
+.week-image-figure {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 12px;
+
+    background: #F3F1F2;
+    border: 1px solid rgba(60, 50, 60, 0.12);
+}
+
+.week-image-figure img {
+    display: block;
+    width: 100%;
+    height: 42vh;
+    min-height: 240px;
+    max-height: 470px;
+
+    object-fit: contain;
+    background: #E5E2E6;
+}
+
+.week-image-figure figcaption {
+    color: #77717B;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+
+/* WEEK-SPECIFIC BACKGROUND TONES */
+
+#week-8 {
+    background: #DAD9DE;
+}
+
+#week-8 .week-image-figure {
+    background: #F2F0EB;
+}
+
+#week-9 {
+    background: #D5D3DA;
+}
+
+#week-9 .week-image-figure {
+    background: #F4F0F1;
+}
+
+#week-10 {
+    background: #DAD9DE;
+}
+
+#week-10 .week-image-figure {
+    background: #F2EFF3;
+}
+
+
+/* WEEK 7–10 BOTTOM NAVIGATION */
+
+#week-7 .slide-bottom,
+#week-8 .slide-bottom,
+#week-9 .slide-bottom,
+#week-10 .slide-bottom {
+    left: 7%;
+    right: 7%;
+    bottom: 20px;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+
+    #reflections .week-menu {
+        max-height: 58vh;
+    }
+
+    #reflections .week-menu a {
+        min-height: 53px;
+    }
+
+    .week-image-inner {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        height: auto;
+    }
+
+    .week-image-slide {
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    .week-image-heading h2 {
+        font-size: 58px;
+    }
+
+    .week-image-number {
+        display: none;
+    }
+
+    .week-image-main {
+        grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    .week-image-copy {
+        max-height: 55vh;
+    }
+
+    #week-7.week-seven-custom {
+        grid-template-columns: 1fr;
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    #week-7 .week-seven-content {
+        max-height: none;
+        overflow: visible;
+    }
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 650px) {
+
+    #reflections .week-menu {
+        max-height: 55vh;
+        overflow-y: auto;
+    }
+
+    #reflections .week-menu a {
+        min-height: 60px;
+    }
+
+    #reflections .week-menu .menu-name {
+        font-size: 18px;
+    }
+
+    #week-7.week-seven-custom {
+        display: block;
+        height: auto;
+        min-height: 100vh;
+        padding: 105px 7% 85px;
+    }
+
+    #week-7 .week-seven-heading h2 {
+        font-size: 58px;
+    }
+
+    #week-7 .week-seven-number {
+        display: none;
+    }
+
+    #week-7 .week-seven-content {
+        max-height: none;
+        overflow: visible;
+        margin-top: 25px;
+        padding: 22px;
+    }
+
+    .week-image-slide {
+        padding: 105px 7% 85px !important;
+    }
+
+    .week-image-inner {
+        display: block;
+    }
+
+    .week-image-heading h2 {
+        font-size: 55px;
+    }
+
+    .week-image-number {
+        display: none;
+    }
+
+    .week-image-main {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .week-image-copy {
+        max-height: none;
+        overflow: visible;
+        padding: 22px 18px;
+        margin-top: 20px;
+    }
+
+    .week-image-figure img {
+        height: auto;
+        min-height: 180px;
+        max-height: 420px;
+    }
+
+    #week-7 .slide-bottom,
+    #week-8 .slide-bottom,
+    #week-9 .slide-bottom,
+    #week-10 .slide-bottom {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        margin-top: 30px;
+    }
+}
