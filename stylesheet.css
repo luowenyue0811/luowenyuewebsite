@@ -2366,3 +2366,112 @@ a {
         margin-top: 30px;
     }
 }
+
+/* =====================================
+   FIX WEEK 7 — FORCE RIGHT COLUMN LAYOUT
+===================================== */
+
+#week-7.week-seven-custom {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    height: 100svh;
+
+    padding: 100px 7vw 75px !important;
+    overflow: hidden;
+}
+
+/* Put heading and reflection side by side */
+
+#week-7 .week-seven-inner {
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 0.8fr)
+        minmax(0, 1.2fr) !important;
+
+    align-items: center !important;
+    gap: clamp(30px, 5vw, 75px) !important;
+
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* LEFT COLUMN */
+
+#week-7 .week-seven-heading {
+    grid-column: 1 !important;
+    width: 100%;
+    min-width: 0;
+}
+
+/* RIGHT COLUMN */
+
+#week-7 .week-seven-content {
+    grid-column: 2 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+
+    box-sizing: border-box;
+    max-height: 68vh;
+    overflow-y: auto;
+
+    padding: 28px 30px !important;
+
+    background: rgba(255,255,255,0.72);
+    border-left: 3px solid #C72E70;
+}
+
+/* Keep navigation at the bottom */
+
+#week-7 .slide-bottom {
+    position: absolute;
+    left: 7%;
+    right: 7%;
+    bottom: 20px;
+}
+
+
+/* MOBILE: STACK CONTENT ONLY ON SMALL SCREENS */
+
+@media (max-width: 760px) {
+
+    #week-7.week-seven-custom {
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+        padding: 100px 7% 35px !important;
+    }
+
+    #week-7 .week-seven-inner {
+        grid-template-columns: 1fr !important;
+        gap: 25px !important;
+    }
+
+    #week-7 .week-seven-heading {
+        grid-column: 1 !important;
+    }
+
+    #week-7 .week-seven-content {
+        grid-column: 1 !important;
+        max-height: none;
+        overflow: visible;
+    }
+
+    #week-7 .slide-bottom {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        margin-top: 30px;
+    }
+}
+
